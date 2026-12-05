@@ -92,3 +92,4 @@
 | TSK-8831 | 2026-11-27 | Clean up legacy dependencies | Medium | In Progress |
 | TSK-6008 | 2026-11-28 | Review API payload structure | High | Under Review |
 | TSK-2934 | 2026-12-01 | Verify localization tables | Low | In Progress |
+| TSK-3777 | 2026-12-05 | Update release documentation | Low | Completed |
