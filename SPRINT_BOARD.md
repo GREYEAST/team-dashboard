@@ -98,3 +98,4 @@
 | TSK-1660 | 2026-12-16 | Verify localization tables | Low | Under Review |
 | TSK-2648 | 2026-12-20 | Review API payload structure | Medium | In Progress |
 | TSK-8667 | 2026-12-23 | Review API payload structure | High | Under Review |
+| TSK-2287 | 2026-12-25 | Review API payload structure | High | Completed |
