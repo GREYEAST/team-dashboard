@@ -100,3 +100,4 @@
 | TSK-8667 | 2026-12-23 | Review API payload structure | High | Under Review |
 | TSK-2287 | 2026-12-25 | Review API payload structure | High | Completed |
 | TSK-2619 | 2026-12-27 | Review API payload structure | High | Under Review |
+| TSK-4500 | 2026-12-28 | Verify localization tables | Low | Under Review |
