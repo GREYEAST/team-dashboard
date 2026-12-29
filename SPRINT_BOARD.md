@@ -102,3 +102,4 @@
 | TSK-2619 | 2026-12-27 | Review API payload structure | High | Under Review |
 | TSK-4500 | 2026-12-28 | Verify localization tables | Low | Under Review |
 | TSK-7291 | 2026-12-29 | Audit deployment manifests | Medium | In Progress |
+| TSK-1160 | 2026-12-29 | Review API payload structure | Low | In Progress |
